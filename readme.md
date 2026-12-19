@@ -38,3 +38,7 @@
 
 1. Для принудительного прерывания скрипта в консоли зажать кнопки `ctrl`+`C`.
 2. Иначе, скрипт сам завершится по истченении указанного `zoomDuration`.
+
+## License
+
+Licensed under the [GNU Affero General Public License v3.0](LICENSE), copyright (c) 2026 Anton Bazhenov.
